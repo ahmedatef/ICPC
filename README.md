@@ -74,10 +74,15 @@ Every file starts with a header comment: problem name, contest, rating and link.
 | C | [The New Year: Meeting Friends](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/C) | 800 | [`C_The-New-Year-Meeting-Friends.cpp`](ICPC/Contests/Intro-to-CP/C_The-New-Year-Meeting-Friends.cpp) |
 | D | [Patrick and Shopping](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/D) | 800 | [`D_Patrick-and-Shopping.cpp`](ICPC/Contests/Intro-to-CP/D_Patrick-and-Shopping.cpp) |
 | E | [Patrick and Shopping](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/E) | 800 | [`E_Patrick-and-Shopping.cpp`](ICPC/Contests/Intro-to-CP/E_Patrick-and-Shopping.cpp) |
+| G | [Elephant](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/G) | 800 | [`G_Elephant.cpp`](ICPC/Contests/Intro-to-CP/G_Elephant.cpp) |
 | H | [Domino piling](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/H) | 800 | [`H_Domino-piling.cpp`](ICPC/Contests/Intro-to-CP/H_Domino-piling.cpp) |
 | I | [Theatre Square](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/I) | 1000 | [`I_Theatre-Square.cpp`](ICPC/Contests/Intro-to-CP/I_Theatre-Square.cpp) |
+| J | [Calculating Function](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/J) | 800 | [`J_Calculating-Function.cpp`](ICPC/Contests/Intro-to-CP/J_Calculating-Function.cpp) |
 | K | [Even Odds](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/K) | 900 | [`K_Even-Odds.cpp`](ICPC/Contests/Intro-to-CP/K_Even-Odds.cpp) |
 | L | [Restoring Three Numbers](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/L) | 800 | [`L_Restoring-Three-Numbers.cpp`](ICPC/Contests/Intro-to-CP/L_Restoring-Three-Numbers.cpp) |
+| N | [Expression](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/N) | 1000 | [`N_Expression.cpp`](ICPC/Contests/Intro-to-CP/N_Expression.cpp) |
+| O | [Drazil and Date](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/O) | 1000 | [`O_Drazil-and-Date.cpp`](ICPC/Contests/Intro-to-CP/O_Drazil-and-Date.cpp) |
+| P | [Compote](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/P) | 800 | [`P_Compote.cpp`](ICPC/Contests/Intro-to-CP/P_Compote.cpp) |
 
 ## Notes
 
