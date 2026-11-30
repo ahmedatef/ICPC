@@ -37,10 +37,13 @@ Every file starts with a header comment: problem name, contest, rating and link.
 | G2 | [Intersection](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/G2) | — | [`G2_Intersection.cpp`](ICPC/Sheet-1/G2_Intersection.cpp) |
 | H | [Division?](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/H) | 800 | [`H_Division.cpp`](ICPC/Sheet-1/H_Division.cpp) |
 | I | [Domino piling](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/I) | 800 | [`I_Domino-piling.cpp`](ICPC/Sheet-1/I_Domino-piling.cpp) |
+| J | [Make a triangle!](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/J) | 800 | [`J_Make-a-triangle.cpp`](ICPC/Sheet-1/J_Make-a-triangle.cpp) |
 | K | [Multiplication Table](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/K) | — | [`K_Multiplication-Table.cpp`](ICPC/Sheet-1/K_Multiplication-Table.cpp) |
 | L1 | [Summation from 1 to N](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/L1) | — | [`L1_Summation-from-1-to-N.cpp`](ICPC/Sheet-1/L1_Summation-from-1-to-N.cpp) |
+| N | [Team](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/N) | 800 | [`N_Team.cpp`](ICPC/Sheet-1/N_Team.cpp) |
 | O | [Sum](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/O) | 800 | [`O_Sum.cpp`](ICPC/Sheet-1/O_Sum.cpp) |
 | P | [Average 2](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/P) | — | [`P_Average-2.cpp`](ICPC/Sheet-1/P_Average-2.cpp) |
+| Q | [Calculating Function](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/Q) | 800 | [`Q_Calculating-Function.cpp`](ICPC/Sheet-1/Q_Calculating-Function.cpp) |
 | T | [Buy a Shovel](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/T) | 800 | [`T_Buy-a-Shovel.cpp`](ICPC/Sheet-1/T_Buy-a-Shovel.cpp) |
 
 ### Practice (offline, from the training sheet)
@@ -74,12 +77,14 @@ Every file starts with a header comment: problem name, contest, rating and link.
 | C | [The New Year: Meeting Friends](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/C) | 800 | [`C_The-New-Year-Meeting-Friends.cpp`](ICPC/Contests/Intro-to-CP/C_The-New-Year-Meeting-Friends.cpp) |
 | D | [Patrick and Shopping](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/D) | 800 | [`D_Patrick-and-Shopping.cpp`](ICPC/Contests/Intro-to-CP/D_Patrick-and-Shopping.cpp) |
 | E | [Patrick and Shopping](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/E) | 800 | [`E_Patrick-and-Shopping.cpp`](ICPC/Contests/Intro-to-CP/E_Patrick-and-Shopping.cpp) |
+| F | [Soldier and Bananas](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/F) | 800 | [`F_Soldier-and-Bananas.cpp`](ICPC/Contests/Intro-to-CP/F_Soldier-and-Bananas.cpp) |
 | G | [Elephant](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/G) | 800 | [`G_Elephant.cpp`](ICPC/Contests/Intro-to-CP/G_Elephant.cpp) |
 | H | [Domino piling](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/H) | 800 | [`H_Domino-piling.cpp`](ICPC/Contests/Intro-to-CP/H_Domino-piling.cpp) |
 | I | [Theatre Square](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/I) | 1000 | [`I_Theatre-Square.cpp`](ICPC/Contests/Intro-to-CP/I_Theatre-Square.cpp) |
 | J | [Calculating Function](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/J) | 800 | [`J_Calculating-Function.cpp`](ICPC/Contests/Intro-to-CP/J_Calculating-Function.cpp) |
 | K | [Even Odds](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/K) | 900 | [`K_Even-Odds.cpp`](ICPC/Contests/Intro-to-CP/K_Even-Odds.cpp) |
 | L | [Restoring Three Numbers](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/L) | 800 | [`L_Restoring-Three-Numbers.cpp`](ICPC/Contests/Intro-to-CP/L_Restoring-Three-Numbers.cpp) |
+| M | [Cheap Travel](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/M) | 1200 | [`M_Cheap-Travel.cpp`](ICPC/Contests/Intro-to-CP/M_Cheap-Travel.cpp) |
 | N | [Expression](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/N) | 1000 | [`N_Expression.cpp`](ICPC/Contests/Intro-to-CP/N_Expression.cpp) |
 | O | [Drazil and Date](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/O) | 1000 | [`O_Drazil-and-Date.cpp`](ICPC/Contests/Intro-to-CP/O_Drazil-and-Date.cpp) |
 | P | [Compote](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/P) | 800 | [`P_Compote.cpp`](ICPC/Contests/Intro-to-CP/P_Compote.cpp) |
