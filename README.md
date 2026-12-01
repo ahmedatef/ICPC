@@ -45,6 +45,7 @@ Every file starts with a header comment: problem name, contest, rating and link.
 | P | [Average 2](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/P) | — | [`P_Average-2.cpp`](ICPC/Sheet-1/P_Average-2.cpp) |
 | Q | [Calculating Function](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/Q) | 800 | [`Q_Calculating-Function.cpp`](ICPC/Sheet-1/Q_Calculating-Function.cpp) |
 | T | [Buy a Shovel](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/T) | 800 | [`T_Buy-a-Shovel.cpp`](ICPC/Sheet-1/T_Buy-a-Shovel.cpp) |
+| X | [Easy Problem](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/X) | — | [`X_Easy-Problem.cpp`](ICPC/Sheet-1/X_Easy-Problem.cpp) |
 
 ### Practice (offline, from the training sheet)
 
