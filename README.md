@@ -13,7 +13,8 @@ ICPC/
 ├── Sheet-3/
 ├── Contests/
 │   ├── Contest-1-Spacetoon/
-│   └── Intro-to-CP/
+│   ├── Intro-to-CP/
+│   └── Loops/
 └── Topics/
     ├── Math/
     ├── Sorting/
@@ -46,6 +47,7 @@ Every file starts with a header comment: problem name, contest, rating and link.
 | Q | [Calculating Function](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/Q) | 800 | [`Q_Calculating-Function.cpp`](ICPC/Sheet-1/Q_Calculating-Function.cpp) |
 | T | [Buy a Shovel](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/T) | 800 | [`T_Buy-a-Shovel.cpp`](ICPC/Sheet-1/T_Buy-a-Shovel.cpp) |
 | X | [Easy Problem](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/X) | — | [`X_Easy-Problem.cpp`](ICPC/Sheet-1/X_Easy-Problem.cpp) |
+| Y | [Hard Problem](https://codeforces.com/group/iUukK6LZkR/contest/721283/problem/Y) | — | [`Y_Hard-Problem.cpp`](ICPC/Sheet-1/Y_Hard-Problem.cpp) |
 
 ### Practice (offline, from the training sheet)
 
@@ -89,6 +91,16 @@ Every file starts with a header comment: problem name, contest, rating and link.
 | N | [Expression](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/N) | 1000 | [`N_Expression.cpp`](ICPC/Contests/Intro-to-CP/N_Expression.cpp) |
 | O | [Drazil and Date](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/O) | 1000 | [`O_Drazil-and-Date.cpp`](ICPC/Contests/Intro-to-CP/O_Drazil-and-Date.cpp) |
 | P | [Compote](https://codeforces.com/group/zrAXvTTOvh/contest/734977/problem/P) | 800 | [`P_Compote.cpp`](ICPC/Contests/Intro-to-CP/P_Compote.cpp) |
+
+### Loops
+
+| # | Problem | Rating | File |
+|---|---------|--------|------|
+| A | [Vanya and Fence](https://codeforces.com/group/zrAXvTTOvh/contest/737968/problem/A) | 800 | [`A_Vanya-and-Fence.cpp`](ICPC/Contests/Loops/A_Vanya-and-Fence.cpp) |
+| C | [Team](https://codeforces.com/group/zrAXvTTOvh/contest/737968/problem/C) | 800 | [`C_Team.cpp`](ICPC/Contests/Loops/C_Team.cpp) |
+| D | [Wrong Subtraction](https://codeforces.com/group/zrAXvTTOvh/contest/737968/problem/D) | 800 | [`D_Wrong-Subtraction.cpp`](ICPC/Contests/Loops/D_Wrong-Subtraction.cpp) |
+| E | [In Search of an Easy Problem](https://codeforces.com/group/zrAXvTTOvh/contest/737968/problem/E) | 800 | [`E_In-Search-of-an-Easy-Problem.cpp`](ICPC/Contests/Loops/E_In-Search-of-an-Easy-Problem.cpp) |
+| F | [Anton and Polyhedrons](https://codeforces.com/group/zrAXvTTOvh/contest/737968/problem/F) | 800 | [`F_Anton-and-Polyhedrons.cpp`](ICPC/Contests/Loops/F_Anton-and-Polyhedrons.cpp) |
 
 ## Notes
 
