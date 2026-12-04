@@ -101,6 +101,7 @@ Every file starts with a header comment: problem name, contest, rating and link.
 | D | [Wrong Subtraction](https://codeforces.com/group/zrAXvTTOvh/contest/737968/problem/D) | 800 | [`D_Wrong-Subtraction.cpp`](ICPC/Contests/Loops/D_Wrong-Subtraction.cpp) |
 | E | [In Search of an Easy Problem](https://codeforces.com/group/zrAXvTTOvh/contest/737968/problem/E) | 800 | [`E_In-Search-of-an-Easy-Problem.cpp`](ICPC/Contests/Loops/E_In-Search-of-an-Easy-Problem.cpp) |
 | F | [Anton and Polyhedrons](https://codeforces.com/group/zrAXvTTOvh/contest/737968/problem/F) | 800 | [`F_Anton-and-Polyhedrons.cpp`](ICPC/Contests/Loops/F_Anton-and-Polyhedrons.cpp) |
+| G | [Hulk](https://codeforces.com/group/zrAXvTTOvh/contest/737968/problem/G) | 800 | [`G_Hulk.cpp`](ICPC/Contests/Loops/G_Hulk.cpp) |
 
 ## Notes
 
