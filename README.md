@@ -14,7 +14,8 @@ ICPC/
 ├── Contests/
 │   ├── Contest-1-Spacetoon/
 │   ├── Intro-to-CP/
-│   └── Loops/
+│   ├── Loops/
+│   └── Contest-1-Delta-Univ/
 └── Topics/
     ├── Math/
     ├── Sorting/
@@ -102,6 +103,14 @@ Every file starts with a header comment: problem name, contest, rating and link.
 | E | [In Search of an Easy Problem](https://codeforces.com/group/zrAXvTTOvh/contest/737968/problem/E) | 800 | [`E_In-Search-of-an-Easy-Problem.cpp`](ICPC/Contests/Loops/E_In-Search-of-an-Easy-Problem.cpp) |
 | F | [Anton and Polyhedrons](https://codeforces.com/group/zrAXvTTOvh/contest/737968/problem/F) | 800 | [`F_Anton-and-Polyhedrons.cpp`](ICPC/Contests/Loops/F_Anton-and-Polyhedrons.cpp) |
 | G | [Hulk](https://codeforces.com/group/zrAXvTTOvh/contest/737968/problem/G) | 800 | [`G_Hulk.cpp`](ICPC/Contests/Loops/G_Hulk.cpp) |
+
+### Contest #1 (ICPC Delta Univ.)
+
+| # | Problem | Rating | File |
+|---|---------|--------|------|
+| A | [Division?](https://codeforces.com/group/zrAXvTTOvh/contest/740296/problem/A) | 800 | [`A_Division.cpp`](ICPC/Contests/Contest-1-Delta-Univ/A_Division.cpp) |
+| C | [Legs](https://codeforces.com/group/zrAXvTTOvh/contest/740296/problem/C) | 800 | [`C_Legs.cpp`](ICPC/Contests/Contest-1-Delta-Univ/C_Legs.cpp) |
+| E | [Super Me5a](https://codeforces.com/group/zrAXvTTOvh/contest/740296/problem/E) | — | [`E_Super-Me5a.cpp`](ICPC/Contests/Contest-1-Delta-Univ/E_Super-Me5a.cpp) |
 
 ## Notes
 
